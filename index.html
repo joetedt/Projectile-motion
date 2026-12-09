@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <link rel = "stylesheet" href = "style.css">
+    <title>Projectile</title>
+</head>
+<body>
+    <header>
+        <div class = "title">
+            PROJECTILE MOTION
+        </div>
+    </header>
+    <main>
+        <div class = "dash">
+            <section class = "heading">
+                <div>
+                    <p class = "minititle">Engineering Kinematics</p>
+                    <h1> PROJECTILE MOTION</h1>
+                    <p class = "subtitle"> 
+                        Analysis and visualisation of projectile trajectories
+                    </p>
+                </div>
+            </section>
+            <section class = "workspace">
+                <div class = "panel controls">
+                    <h2>Simulation Parameters</h2>
+
+                <!--controls-->
+                    <div class = "input">
+                        <label for = "velocity">Initial Velocity (m/s)</label>
+                        <input type = "numbers" id = "velocity" value = "30" min = "0" step = "0.01">
+                        <label for = "launchtheta">Launch angle</label>
+                        <input type = "numbers" id = "launchtheta" value = "15" min = "0" max = "90" step = "0.01">
+                        <label for = "Initialheight">Initial Height (m)</label>
+                        <input type = "numbers" id = "InitialHeight" value = "0" min = "0" step = "0.01">
+                        <label for = "gravity">Gravititational pull (m/s<sup>2</sup>)</label>
+                        <input type = "numbers" id = "gravity" value = "9.81" min = "0" step = "0.01">
+
+                        <button id = "Simulate">RUN</button>
+                    </div>
+                </div>
+                <!--Controls-->
+
+                <!--visualisation-->
+                <div class = "panel simulation">
+                    <div class = "panel-heading">
+                        <h2>Visualisation</h2>
+                    </div>
+                    <canvas id = "trajectoryCanvas"></canvas>
+                </div>
+            </section>
+
+            <section class = "results">
+                <div class = "panel metric">
+
+                    <p>MAXIMUM HEIGHT</p>
+                    <h3 id = "maxHeight">--</h3>
+                    <span>metres (m)</span>
+
+
+                    <p>HORIZONTAL RANGE</p>
+                    <h3 id = "range">--</h3>
+                    <span>metres</span>
+
+                    <p>FLIGHT TIME</p>
+                    <h3 id = "flight">--</h3>
+                    <span>seconds</span>
+
+                </div>
+            </section>
+        </div>
+    </main>
+    
+</body>
+</html>
