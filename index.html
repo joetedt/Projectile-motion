@@ -24,7 +24,7 @@
                 </div>
             </section>
             <section class = "workspace">
-                <div class = "panel controls">
+                <div class = "panel controls" id = "panel">
                     <h2>Simulation Parameters</h2>
 
                 <!--controls-->
@@ -55,23 +55,30 @@
             <section class = "results">
                 <div class = "panel metric">
 
-                    <p>MAXIMUM HEIGHT</p>
-                    <h3 id = "maxHeight">--</h3>
-                    <span>metres (m)</span>
+                    <div class = "panel metric">
+                        <p>MAXIMUM HEIGHT</p>
+                        <h3 id = "maxHeight">-------</h3>
+                        <span>Metres (m)</span>
+                    </div>
 
+                    <div class = "panel metric">
+                        <p>HORIZONTAL RANGE</p>
+                        <h3 id = "range">-------</h3>
+                        <span>Metres</span>
+                    </div>
 
-                    <p>HORIZONTAL RANGE</p>
-                    <h3 id = "range">--</h3>
-                    <span>metres</span>
-
-                    <p>FLIGHT TIME</p>
-                    <h3 id = "flight">--</h3>
-                    <span>seconds</span>
+                    <div class = "panel metric">
+                        <p>FLIGHT TIME</p>
+                        <h3 id = "flight">-------</h3>
+                        <span>Seconds</span>
+                    </div>
 
                 </div>
             </section>
         </div>
     </main>
+
+<script src = "script.js"></script>
     
 </body>
 </html>
