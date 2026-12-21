@@ -20,3 +20,4 @@ An interactive projectile motion simulator built using HTML, CSS and JavaScript.
 Enter the projectile parameters and click **Simulate** to view the trajectory and calculated results.
 
 ## Live Demo
+[Visit the Live Site](https://joetedt.github.io/Projectile-motion)
